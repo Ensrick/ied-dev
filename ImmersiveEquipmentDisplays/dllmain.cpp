@@ -170,7 +170,7 @@ extern "C"
 		PLUGIN_NAME,
 		PLUGIN_AUTHOR,
 		"n/a",
-		SKSEPluginVersionData::kVersionIndependentEx_None,
+		SKSEPluginVersionData::kVersionIndependentEx_AddressLibraryV5,
 		SKSEPluginVersionData::kVersionIndependent_AddressLibraryPostAE
 #if defined(SKMP_AE_POST_629)
 			| SKSEPluginVersionData::kVersionIndependent_StructsPost629
